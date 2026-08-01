@@ -1,2 +1,2 @@
-# CodeCarafter
+# CodeCrafter
 PICT Hackathon
